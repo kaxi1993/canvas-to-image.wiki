@@ -24,6 +24,8 @@ import canvasToImage from 'canvas-to-image';
 
 canvasToImage(canvasId, options);
 
+canvasId // can be id attribute or canvas html element itself 
+
 options = {
   name: 'custom name', // default image
   type: 'jpg',         // default png, accepted values jpg or png
